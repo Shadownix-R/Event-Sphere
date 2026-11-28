@@ -225,7 +225,7 @@ export default function App() {
       </section>
 
       <footer className="footer">
-        <span>Event operations</span>
+        <span>Event Sphere by Rushil13</span>
         <span aria-live="polite">
           {realtimeStatus === 'connected' ? 'Scores update in real time' : 'Live updates are reconnecting'}
         </span>
